@@ -1,0 +1,5 @@
+line 4: portions must be a whole number
+line 5: portions must be from 1 to 150
+line 6: expected 2 values
+line 7: portions must be from 1 to 150
+line 12: expected 2 values
